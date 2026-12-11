@@ -1,0 +1,29 @@
+   ▲ Next.js 15.5.24
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.0.108:3000
+   - Environments: .env.local, .env
+   - Experiments (use with caution):
+     · serverActions
+
+ ✓ Starting...
+ ✓ Ready in 3s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 2.4s (240 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 17.9s (1318 modules)
+ GET /login 200 in 19354ms
+ ○ Compiling /app/workspace/[slug]/clients ...
+ ✓ Compiled /app/workspace/[slug]/clients in 10.9s (2694 modules)
+ GET /app/workspace/nova-digital-agency/clients 307 in 12414ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 699ms (2688 modules)
+ GET /api/auth/csrf 200 in 2138ms
+ POST /api/auth/callback/credentials 302 in 862ms
+ GET /api/auth/csrf 200 in 23ms
+ POST /api/auth/callback/credentials 302 in 353ms
+ ○ Compiling /app/workspace/[slug] ...
+ ✓ Compiled /app/workspace/[slug] in 8s (3712 modules)
+ GET /app/workspace/nova-digital-agency 200 in 12627ms
+ ○ Compiling /app/workspace/[slug]/clients ...
+ ✓ Compiled /app/workspace/[slug]/clients in 2s (2183 modules)
+ GET /app/workspace/nova-digital-agency/clients 200 in 2960ms

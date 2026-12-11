@@ -442,7 +442,6 @@ const INVOICES: InvoiceSeed[] = [
 // ---------------------------------------------------------------------------
 // Helpers
 // ---------------------------------------------------------------------------
-const now = () => new Date();
 const daysFrom = (offset: number) => {
   const d = new Date();
   d.setDate(d.getDate() + offset);
@@ -756,15 +755,15 @@ function columnNameFor(category: ColumnCategory): string {
 }
 
 const COMMENTS = [
-  (t: string) => `Assigned to me — starting on this today.`,
-  (t: string) => `A couple of edge cases to confirm with the client before we finalize.`,
-  (t: string) => `Looks good on my end, ready for review.`,
-  (t: string) => `I'll pick this up after the current sprint.`,
-  (t: string) => `Client asked for a slightly different approach on this one.`,
-  (t: string) => `Done! Pushed the changes and left a note in the PR.`,
+  () => `Assigned to me — starting on this today.`,
+  () => `A couple of edge cases to confirm with the client before we finalize.`,
+  () => `Looks good on my end, ready for review.`,
+  () => `I'll pick this up after the current sprint.`,
+  () => `Client asked for a slightly different approach on this one.`,
+  () => `Done! Pushed the changes and left a note in the PR.`,
 ];
-function sampleComment(title: string, count: number, index: number): string {
-  return COMMENTS[(index + count) % COMMENTS.length](title);
+function sampleComment(_title: string, count: number, index: number): string {
+  return COMMENTS[(index + count) % COMMENTS.length]();
 }
 
 main()
